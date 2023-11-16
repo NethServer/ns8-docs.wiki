@@ -87,6 +87,11 @@ podman exec -ti samba-dc smbclient -L \\localhost
 
 You can install another Samba instance on a different node. Samba instances will be configured as [master-master replica](https://ns8.nethserver.org/en/latest/user_domains.html#provider-replicas).
 
+![image](https://github.com/NethServer/ns8-docs/assets/804596/773594a2-4904-4a43-99b8-995ca3ed99ec)
+
+
+Replicas talk to each other using the WireGuard VPN, with a start topology: beware of this when configuring on worker nodes!
+
 :warning: SysVol is not replicated: no GPO between repliacs nor file server.
 
 # OpenLDAP
