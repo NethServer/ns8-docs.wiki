@@ -150,7 +150,7 @@ Source: https://community.nethserver.org/t/ns8-change-node-ssh-port-22-permanent
 
 # Cockpit
 
-[Does NS8 has Cockpit?](https://ns8.nethserver.org/en/main/faq.html#does-nethserver-8-have-cockpit) No.
+[Does NS8 has Cockpit?](https://ns8.nethserver.org/en/main/faq.html#does-nethserver-8-have-cockpit) Maybe.
 
 
 # Quiz
