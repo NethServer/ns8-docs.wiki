@@ -55,6 +55,8 @@ Enable the file server:
 
 NS8 can have as many network interfaces as you want!
 
+You can [manage the users from the UI](https://ns8.nethserver.org/en/latest/user_domains.html#user-and-groups), but let's see how to do it by using command line.
+
 :hammer_and_wrench: List the configured users using `samba-tool`
 ```
 runagent -m samba1 /bin/bash
@@ -105,6 +107,23 @@ Account provider OpenLDAP
 - Gruppo Domain Admins (OpenLDAP RW, Samba GPO, Admin portale utenti)
 
 ## OpenLDAP replica
+
+# Password policies
+
+You can change password strength and expiration [policies](https://ns8.nethserver.org/en/main/user_domains.html#password-policy) from the provider page:
+![image](https://github.com/NethServer/ns8-docs/assets/804596/071ab804-e85d-44b7-9acf-5bd1c2626df6)
+
+# User portal
+
+The [user portal](https://ns8.nethserver.org/en/main/user_domains.html#user-management-portal) can be used by users to change their own password.
+It's available at `https://<fqdn>/users-admin/<domain>
+Example: `https://dn1.leader.cluster0.gs.nethserver.net/users-admin/ad.leader.cluster0.gs.nethserver.net/#/login`
+
+Access it with the `Administrator` user and try it:
+![image](https://github.com/NethServer/ns8-docs/assets/804596/47e233c6-66db-4d06-9652-c2b713555112)
+
+![image](https://github.com/NethServer/ns8-docs/assets/804596/1be6facc-1e39-4ba9-880d-b34fdd490c79)
+
 
 # Quiz
 
