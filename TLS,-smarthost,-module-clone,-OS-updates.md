@@ -12,7 +12,14 @@ After a while, the certificate is created: just reload (CTRL+R) the cluster-admi
 
 # Smarthost
 
-- (!) non è ancora integrato con Mail
+The [SMTP smarthost](https://ns8.nethserver.org/en/main/modules.html#smtp-smarthost) can be used by modules to send mail.
+
+Configuration:
+
+https://github.com/NethServer/ns8-docs/assets/804596/c7501d26-bc89-4890-bf82-ded6026de3cb
+ 
+
+:warning: It's not still integrated with the mail server module.
 
 # Clone and move
 
