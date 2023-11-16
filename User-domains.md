@@ -10,7 +10,7 @@ Uninstall the current NS8 version (all data will be lost):
 bash /var/lib/nethserver/node/uninstall.sh
 ```
 
-Now [install a testing release](https://nethserver.github.io/ns8-core/quickstart/#core-install-custom-images) (RC2):
+:hammer_and_wrench: Now [install a testing release](https://nethserver.github.io/ns8-core/quickstart/#core-install-custom-images) (RC2):
 ```
 curl https://raw.githubusercontent.com/NethServer/ns8-core/main/core/install.sh > install.sh
 TESTING=1 bash install.sh ghcr.io/nethserver/core:2.2.0-rc.1
