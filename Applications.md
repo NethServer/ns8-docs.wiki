@@ -6,6 +6,10 @@
 - Install, configure with LE certificate and bind to a user domain
 - Access Nextcloud as `first.user`
 
+Check the application status page, see the app services
+
+![image](https://github.com/NethServer/ns8-docs/assets/2920838/de43ba4a-5927-4b9f-bb79-3a68e063c438)
+
 Run the Nextcloud CLI tool
 
     runagent -m nextcloud2 occ status
