@@ -105,12 +105,27 @@ Replicas talk to each other using the WireGuard VPN, with a start topology: bewa
 Install it from `Domain and users` page, then provision it:
 ![image](https://github.com/NethServer/ns8-docs/assets/804596/33e8cf82-9b50-4561-a7f4-bda3f6e1980a)
 
+:hammer_and_wrench: Enable OpenLDAP debug:
+```
 runagent -m openldap1 /bin/bash
+podman exec -i openldap ldapmodify <<EOF
+dn: cn=config
+changetype: modify
+replace: olcLogLevel
+olcLogLevel: config stats sync
+EOF
+SASL/EXTERNAL authentication started
+SASL username: gidNumber=101+uidNumber=100,cn=peercred,cn=external,cn=auth
+SASL SSF: 0
+modifying entry "cn=config"
+```
 
-- `ldapsearch`
-- Policy Password
-- Portale utente
-- Gruppo Domain Admins (OpenLDAP RW, Samba GPO, Admin portale utenti)
+See LDAP content:
+```
+runagent -m openldap1 /bin/bash
+podman exec -i openldap ldapsearch
+```
+
 
 ## OpenLDAP replica
 
