@@ -32,7 +32,7 @@ Access the Software Center, and click `Core Apps` to verify that you installed t
 Click on [`Software repositories`](https://ns8.nethserver.org/en/latest/modules.html#software-repositories), make sure testing is enabled on the main repository:
 ![image](https://github.com/NethServer/ns8-docs/assets/804596/c21b9c8c-2cad-466d-901d-b5e0666bf680)
 
-:hammer: The main repository is hosted on a CDN, it's automatically update from [this repo](https://github.com/NethServer/ns8-repomd/)
+:hammer_and_wrench:  The main repository is hosted on a CDN, it's automatically update from [this repo](https://github.com/NethServer/ns8-repomd/)
 
 # Samba AD
 
@@ -55,6 +55,17 @@ Enable the file server:
 
 NS8 can have as many network interfaces as you want!
 
+:hammer_and_wrench: List the configured users using `samba-tool`
+```
+runagent -m samba1 /bin/bash
+podman exec -ti samba-dc samba-tool user list
+
+krbtgt
+ldapservice
+Guest
+Administrator
+```
+
 ### File server
 
 Go to the user domain page, click on `File server`:
@@ -65,7 +76,11 @@ Access the `Share folders` page and click on `Create shared folder`. Configurati
 
 You can edit the [ACLs from a Windows client](https://ns8.nethserver.org/en/latest/file_server.html).
 
-
+:hammer_and_wrench: List the configured folders using `smbclient`
+```
+runagent -m samba1 /bin/bash
+podman exec -ti samba-dc smbclient -L \\localhost
+```
 - Ispezionare una share con smbclient
 - Lista utenti con smbtool
 
