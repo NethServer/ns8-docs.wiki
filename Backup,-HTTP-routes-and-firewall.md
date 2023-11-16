@@ -1,5 +1,54 @@
 # Backup
 
+## Cluster backup
+
+First things first: setup a passphrase to encrypt the cluster backup.
+![image](https://github.com/NethServer/ns8-docs/assets/804596/9922e4b9-808d-43c3-9683-5e5479ff9ef0)
+
+The cluster configuration backup is used to restore the system in case of a disaster.
+It contains also the configuration of data backup repositories.
+
+:warning: If you loose the passphrase of the cluster backup, you will not be able also to recover the data backup!
+
+## Data backup
+
+Data backup are executed with `restic`: a new restic encryption key is randomly generated when a backup repositories is created.
+Create a new backup repository for local storage:
+![image](https://github.com/NethServer/ns8-docs/assets/804596/0533cd23-1201-4ff9-b273-02797a68d1fd)
+
+You can [attach the local storage to a custom disk](https://ns8.nethserver.org/en/main/backup.html#local-storage).
+
+:hammer_and_wrench: Prepare a fake disk to be attached to local backup repository:
+```
+dd if=/dev/zero of=/fakedisk bs=1M count=4096
+mkfs.ext4  /fakedisk
+podman volume create --label org.nethserver.role=backup --opt=device=/fakedisk --opt=o=noatime backup00
+echo BACKUP_VOLUME=backup00 > /var/lib/nethserver/node/state/rclone-webdav.env
+systemctl restart rclone-webdav.service
+podman volume rm rclone-webdav
+```
+
+:tipping_hand_man: You can configure a custom restic encryption key during backup repository creation.
+![image](https://github.com/NethServer/ns8-docs/assets/804596/2b1e0cb3-8395-4719-9056-98d65b4af9ad)
+
+
+Now schedule a backup:
+1. 
+![image](https://github.com/NethServer/ns8-docs/assets/804596/ac8b29e9-03e4-473a-8626-6d38fe3e64b8)
+
+2. 
+![image](https://github.com/NethServer/ns8-docs/assets/804596/a1db74ba-2126-4791-b42a-98fca352c10c)
+
+3. Retention
+![image](https://github.com/NethServer/ns8-docs/assets/804596/ae21cb14-8814-4f7f-9da2-2aea341ea4ee)
+
+
+
+:tipping_hand_man:  You can schedule multiple backup for one or more modules.
+Example: if Nextcloud data are very important to you, you can schedule a daily backup to a remote cloud provider and schedule an hourly backup to local storage.
+
+NS8 has a cluster configuration
+
 Configurazione del backup
 \- backup su local storage (montaggio disco USB)
 \- stato e occupazione backup
