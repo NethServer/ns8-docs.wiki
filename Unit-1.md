@@ -46,3 +46,10 @@ Change the leader node
 
 Select action `create-task` :information_source: 
 
+## Quiz
+
+- How can I add more Wireguard clients to the cluster VPN?
+
+## Q&A
+
+:raised_hand_with_fingers_splayed: :raised_hand_with_fingers_splayed: :raised_hand_with_fingers_splayed: 
