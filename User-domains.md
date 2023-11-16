@@ -50,16 +50,22 @@ Next select `Samba`:
 You can now provision the domain:
 ![image](https://github.com/NethServer/ns8-docs/assets/804596/20bcdadf-ca58-4a86-9cf5-2c5e4f55ff0a)
 
-
 Enable the file server:
 ![image](https://github.com/NethServer/ns8-docs/assets/804596/2ab65d8b-2517-4b76-a12b-042813131e9e)
 
+NS8 can have as many network interfaces as you want!
+
+### File server
+
+Go to the user domain page, click on `File server`:
+![image](https://github.com/NethServer/ns8-docs/assets/804596/24357089-496a-4dde-9ae4-f058cc2a9e32)
+
+Access the `Share folders` page and click on `Create shared folder`. Configuration of a folder:
+![Screenshot from 2023-11-16 14-00-03](https://github.com/NethServer/ns8-docs/assets/804596/3bef69b5-f8fd-4f47-aa84-1f88203acde4)
+
+You can edit the [ACLs from a Windows client](https://ns8.nethserver.org/en/latest/file_server.html).
 
 
-
-Account provider Samba e File Server
-
-- Creare share, permessi
 - Ispezionare una share con smbclient
 - Lista utenti con smbtool
 
