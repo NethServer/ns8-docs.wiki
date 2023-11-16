@@ -29,20 +29,20 @@ Access the Software Center, and click `Core Apps` to verify that you installed t
 ![image](https://github.com/NethServer/ns8-docs/assets/804596/16b765d3-6961-48b5-92f1-68eeb2af1dc7)
 ![image](https://github.com/NethServer/ns8-docs/assets/804596/5069db72-a217-483e-8c5f-2b587f02c96f)
 
-Click on `Software repositories`, make sure testing is enabled on the main repository:
+Click on [`Software repositories`](https://ns8.nethserver.org/en/latest/modules.html#software-repositories), make sure testing is enabled on the main repository:
 ![image](https://github.com/NethServer/ns8-docs/assets/804596/c21b9c8c-2cad-466d-901d-b5e0666bf680)
 
 
+# Samba AD
 
 
-## Samba AD
 Account provider Samba e File Server
 
 - Creare share, permessi
 - Ispezionare una share con smbclient
 - Lista utenti con smbtool
 
-## OpenLDAP
+# OpenLDAP
 Account provider OpenLDAP
 
 - `ldapsearch`
