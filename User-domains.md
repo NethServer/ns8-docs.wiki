@@ -66,9 +66,10 @@ Guest
 Administrator
 ```
 
-### File server
+## File server
 
 Go to the user domain page, click on `File server`:
+
 ![image](https://github.com/NethServer/ns8-docs/assets/804596/24357089-496a-4dde-9ae4-f058cc2a9e32)
 
 Access the `Share folders` page and click on `Create shared folder`. Configuration of a folder:
@@ -81,10 +82,16 @@ You can edit the [ACLs from a Windows client](https://ns8.nethserver.org/en/late
 runagent -m samba1 /bin/bash
 podman exec -ti samba-dc smbclient -L \\localhost
 ```
-- Ispezionare una share con smbclient
-- Lista utenti con smbtool
+
+## AD replica
+
+You can install another Samba instance on a different node. Samba instances will be configured as [master-master replica](https://ns8.nethserver.org/en/latest/user_domains.html#provider-replicas).
+
+:warning: SysVol is not replicated: no GPO between repliacs nor file server.
 
 # OpenLDAP
+
+[OpenLDAP](https://ns8.nethserver.org/en/latest/user_domains.html#ldap-server-rfc2307) module can be installed **multiple time** per node.
 Account provider OpenLDAP
 
 - `ldapsearch`
@@ -92,6 +99,11 @@ Account provider OpenLDAP
 - Portale utente
 - Gruppo Domain Admins (OpenLDAP RW, Samba GPO, Admin portale utenti)
 
+## OpenLDAP replica
+
+# Quiz
+
+- How many Active Directory can you install on a cluster? Why?
 Interrogazione
 
 - quanti Samba per nodo?
