@@ -39,7 +39,7 @@ Core updates
 - Upgrade B2 to RC1
 
 Change the leader node
-- reachable leader
+- reachable leader (Nodes page)
 - unreachable leader https://ns8.nethserver.org/en/main/cluster.html#unreachable-leader-node
     
 ## Audit trail
