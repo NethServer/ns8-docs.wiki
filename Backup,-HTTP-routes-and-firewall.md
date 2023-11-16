@@ -33,27 +33,28 @@ podman volume rm rclone-webdav
 
 
 Now schedule a backup:
-1. 
+
+1. What
+
 ![image](https://github.com/NethServer/ns8-docs/assets/804596/ac8b29e9-03e4-473a-8626-6d38fe3e64b8)
 
-2. 
+2. Where
+
 ![image](https://github.com/NethServer/ns8-docs/assets/804596/a1db74ba-2126-4791-b42a-98fca352c10c)
 
-3. Retention
-![image](https://github.com/NethServer/ns8-docs/assets/804596/ae21cb14-8814-4f7f-9da2-2aea341ea4ee)
+3. When and how long
 
+![image](https://github.com/NethServer/ns8-docs/assets/804596/ae21cb14-8814-4f7f-9da2-2aea341ea4ee)
 
 
 :tipping_hand_man:  You can schedule multiple backup for one or more modules.
 Example: if Nextcloud data are very important to you, you can schedule a daily backup to a remote cloud provider and schedule an hourly backup to local storage.
 
-NS8 has a cluster configuration
 
 Configurazione del backup
-\- backup su local storage (montaggio disco USB)
 \- stato e occupazione backup
-\- strategie backup multipli
 \- ricerca `restic-` nel log dell'app
+
 
 # Module restore
 Restore e Disaster Recovery
