@@ -41,6 +41,14 @@ Click on [`Software repositories`](https://ns8.nethserver.org/en/latest/modules.
 To install it, access the `Domains and users page`, then click on `Create domain`:
 ![image](https://github.com/NethServer/ns8-docs/assets/804596/d2f81e41-560b-4d77-86ba-a09832f1dd07)
 
+Select `Internal` and click `Next`
+![image](https://github.com/NethServer/ns8-docs/assets/804596/9f1f5f7b-9569-4852-bc5d-edf52540dbb4)
+
+Next select `Samba`:
+![image](https://github.com/NethServer/ns8-docs/assets/804596/135d19d6-0021-464f-ba37-35f07d627359)
+
+
+
 Account provider Samba e File Server
 
 - Creare share, permessi
