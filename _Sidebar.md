@@ -1,4 +1,4 @@
-
+[NS8 crash course](https://github.com/NethServer/ns8-docs/wiki)
 
 1. [Lab environment](https://github.com/NethServer/ns8-docs/wiki/Lab-environment)
 2. [Multi-node architecture](https://github.com/NethServer/ns8-docs/wiki/Multi%E2%80%90node-architecture)
