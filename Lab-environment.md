@@ -1,4 +1,4 @@
-## Node DNS
+## Node DNS records
 
 FQDN
 
