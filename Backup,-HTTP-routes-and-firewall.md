@@ -73,6 +73,12 @@ systemctl --user status backup1.timer
 Access again the wiki and delete the page. 
 
 It's now time to restore the lost page from backup!
+Access the `Backup` page, on the bottom click on `Restore an app`:
+![image](https://github.com/NethServer/ns8-docs/assets/804596/cd7867a8-f49d-4c06-b2a0-95ef951b305a)
+
+Select the app instance to restore and tick the `Replace existing <xxx> instance`:
+![image](https://github.com/NethServer/ns8-docs/assets/804596/83bb09cb-ffe2-4806-905d-9edcd0c952a9)
+
 
 
 Restore e Disaster Recovery
