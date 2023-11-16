@@ -105,6 +105,7 @@ Replicas talk to each other using the WireGuard VPN, with a start topology: bewa
 Install it from `Domain and users` page, then provision it:
 ![image](https://github.com/NethServer/ns8-docs/assets/804596/33e8cf82-9b50-4561-a7f4-bda3f6e1980a)
 
+runagent -m openldap1 /bin/bash
 
 - `ldapsearch`
 - Policy Password
@@ -112,6 +113,10 @@ Install it from `Domain and users` page, then provision it:
 - Gruppo Domain Admins (OpenLDAP RW, Samba GPO, Admin portale utenti)
 
 ## OpenLDAP replica
+
+All OpenLDAP instance for the same domain are configured as replica in master-master mode.
+
+:tipping_hand_man: Install instances on different nodes to have a real high availability for the user domain provider!
 
 # Password policies
 
