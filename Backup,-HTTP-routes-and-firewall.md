@@ -50,10 +50,12 @@ Now schedule a backup:
 :tipping_hand_man:  You can schedule multiple backup for one or more modules.
 Example: if Nextcloud data are very important to you, you can schedule a daily backup to a remote cloud provider and schedule an hourly backup to local storage.
 
+Backup status and disk occupation are available from `Backup` page under `Schedule` section, example:
+![image](https://github.com/NethServer/ns8-docs/assets/804596/9488da99-e0dc-4986-bd9e-ee50d872f610)
 
-Configurazione del backup
-\- stato e occupazione backup
-\- ricerca `restic-` nel log dell'app
+
+:tipping_hand_man: You can search for backup logs directly from the `System logs` page:
+![image](https://github.com/NethServer/ns8-docs/assets/804596/bf253730-8b1f-461a-bef5-b3c1f9baa098)
 
 
 # Module restore
