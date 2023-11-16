@@ -48,7 +48,7 @@ Select action `create-task` :information_source:
 
 ## Quiz
 
-- How can I add more Wireguard clients to the cluster VPN?
+- How can I add more WireGuard clients to the cluster VPN?
 
 ## Q&A
 
