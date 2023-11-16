@@ -6,6 +6,10 @@
 - Install, configure with LE certificate and bind to a user domain
 - Access Nextcloud as `first.user`
 
+Run the Nextcloud CLI tool
+
+    runagent -m nextcloud2 occ status
+
 ## NS8 node insight
 
 Ref https://nethserver.github.io/ns8-core/modules/rootless_rootfull/#rootless-vs-rootfull
@@ -61,6 +65,14 @@ List Podman pods
 
     podman pod ls
 
+Execute a command in a running container
+
+    podman exec nextcloud-app cat /etc/os-release
+
+Get an interactive shell (which one?)
+
+    podman exec -ti nextcloud-app sh -l
+
 ## Logs
 
 - Cluster, Node, App filters
@@ -87,7 +99,8 @@ For example
 
 ## Quiz
 
-- Why we use `loginctl terminate-user` and not `loginctl disable-linger`?
+- Why shall we use `loginctl terminate-user` and not `loginctl disable-linger`?
+- What are the steps required to run `doveadm` in Mail?
 
 ## Q&A
 
