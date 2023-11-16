@@ -131,7 +131,9 @@ Access it with the `Administrator` user and try it:
 
 # External user domains
 
-You can connect also [external LDAP servers](https://ns8.nethserver.org/en/latest/user_domains.html#external-ldap-server).
+You can connect also [external LDAP servers](https://ns8.nethserver.org/en/latest/user_domains.html#external-ldap-server):
+![image](https://github.com/NethServer/ns8-docs/assets/804596/4da923bf-32dd-4174-9248-55b45a50a58a)
+
 
 # Quiz
 
