@@ -57,6 +57,10 @@ Module components, list Systemd service units
 
     systemctl --user --type=service -q
 
+List Podman images
+
+    podman images
+
 List running Podman containers
 
     podman ps
@@ -68,6 +72,10 @@ List Podman volumes
 List Podman pods
 
     podman pod ls
+
+System information, by Podman
+
+    podman system info
 
 Execute a command in a running container
 
