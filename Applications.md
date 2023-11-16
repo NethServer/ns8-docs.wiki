@@ -69,7 +69,7 @@ Execute a command in a running container
 
     podman exec nextcloud-app cat /etc/os-release
 
-Get an interactive shell (which one?)
+Get an **interactive** shell (which one?)
 
     podman exec -ti nextcloud-app sh -l
 
