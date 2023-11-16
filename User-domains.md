@@ -22,8 +22,8 @@ create-cluster dn1.leader.cluster0.gs.nethserver.net:55820 10.5.4.0/24 Nethesis,
 ```
 
 Access the web interface and login with default credentials:
-- user: admin
-- password: Nethesis,1234
+- user: `admin`
+- password: `Nethesis,1234`
 
 Access the Software Center, and click `Core Apps` to verify that you installed the testing releases of core module.
 ![image](https://github.com/NethServer/ns8-docs/assets/804596/16b765d3-6961-48b5-92f1-68eeb2af1dc7)
