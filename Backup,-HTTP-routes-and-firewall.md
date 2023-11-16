@@ -53,12 +53,28 @@ Example: if Nextcloud data are very important to you, you can schedule a daily b
 Backup status and disk occupation are available from `Backup` page under `Schedule` section, example:
 ![image](https://github.com/NethServer/ns8-docs/assets/804596/9488da99-e0dc-4986-bd9e-ee50d872f610)
 
-
 :tipping_hand_man: You can search for backup logs directly from the `System logs` page:
 ![image](https://github.com/NethServer/ns8-docs/assets/804596/bf253730-8b1f-461a-bef5-b3c1f9baa098)
 
+Backup a new module:
+- Access the `Software Center` page and install `Dokuwiki`, then configure the `Dokuwiki` instance
+  If you want, just access the application and write something to the wiki
+- Configure a backup for Dokuwiki and execute it
+
+:hammer_and_wrench: Verify the backup status from command line:
+```
+runagent -m dokuwiki1 /bin/bash
+systemctl --user list-timers
+systemctl --user status backup1.timer
+```
 
 # Module restore
+
+Access again the wiki and delete the page. 
+
+It's now time to restore the lost page from backup!
+
+
 Restore e Disaster Recovery
 \- restore di nextcloud (con replace)
 
