@@ -32,6 +32,7 @@ Access the Software Center, and click `Core Apps` to verify that you installed t
 Click on [`Software repositories`](https://ns8.nethserver.org/en/latest/modules.html#software-repositories), make sure testing is enabled on the main repository:
 ![image](https://github.com/NethServer/ns8-docs/assets/804596/c21b9c8c-2cad-466d-901d-b5e0666bf680)
 
+:hammer: The main repository is hosted on a CDN, it's automatically update from [this repo](https://github.com/NethServer/ns8-repomd/
 
 # Samba AD
 
