@@ -111,16 +111,46 @@ Create a custom rule for the the user portal:
 :warning: When configuring an application with Let's Encrypt certificate, such certificate can't be removed!
 
 # Firewall
-Firewall
 
-- firewall-cmd --list-all
-- cambio porta SSH https://community.nethserver.org/t/ns8-change-node-ssh-port-22-permanently/22397/6?u=davidep
+NS8 comes with a [built-in firewall](https://ns8.nethserver.org/en/main/firewall.html) to protect local running applications.
 
-# Cockpit (?)
+You can see the firewall rules from the nodes page:
+![image](https://github.com/NethServer/ns8-docs/assets/804596/d572ae92-20af-463c-be22-b912079d2d3c)
 
-Abilitare Cockpit ?
+List of open ports:
+![image](https://github.com/NethServer/ns8-docs/assets/804596/fbee8f08-c58d-444c-a9cb-0cb779788af0)
 
-- comandi
+
+:hammer_and_wrench: You can list currently open port also from command line. Type as root:
+```
+firewall-cmd --list-all
+```
+
+Or:
+```
+nft list table inet firewalld
+```
+
+## Change SSH port
+
+```
+# Make sshd listen on :22 and :2222
+printf "Port 22\nPort 2222\n" > /etc/ssh/sshd_config.d/10-ports.conf
+# Authorize sshd to listen port 2222
+semanage port -a -t ssh_port_t -p tcp 2222
+# Change Firewalld SSH service configuration to use port 2222
+firewall-cmd --permanent --service=ssh --add-port=2222/tcp
+firewall-cmd --permanent --service=ssh --remove-port=22/tcp
+# Restart service and apply new firewall configuration
+systemctl restart sshd
+firewall-cmd --reload
+```
+
+Source: https://community.nethserver.org/t/ns8-change-node-ssh-port-22-permanently/22397/6?u=davidep
+
+# Cockpit
+
+[Does NS8 has Cockpit?](https://ns8.nethserver.org/en/main/faq.html#does-nethserver-8-have-cockpit) No.
 
 
 # Quiz
