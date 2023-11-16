@@ -50,10 +50,9 @@ Next select `Samba`:
 You can now provision the domain:
 ![image](https://github.com/NethServer/ns8-docs/assets/804596/20bcdadf-ca58-4a86-9cf5-2c5e4f55ff0a)
 
-Enable the file server:
-![image](https://github.com/NethServer/ns8-docs/assets/804596/2ab65d8b-2517-4b76-a12b-042813131e9e)
+Remember to follow the [naming conventions](https://ns8.nethserver.org/en/latest/user_domains.html#dns-and-ad-domain)!
 
-NS8 can have as many network interfaces as you want!
+:tipping_hand_man: NS8 can have as many network interfaces as you want!
 
 You can [manage the users from the UI](https://ns8.nethserver.org/en/latest/user_domains.html#user-and-groups), but let's see how to do it by using command line.
 
@@ -69,6 +68,9 @@ Administrator
 ```
 
 ## File server
+
+During the provision, enable the file server:
+![image](https://github.com/NethServer/ns8-docs/assets/804596/2ab65d8b-2517-4b76-a12b-042813131e9e)
 
 Go to the user domain page, click on `File server`:
 
@@ -99,7 +101,10 @@ Replicas talk to each other using the WireGuard VPN, with a start topology: bewa
 # OpenLDAP
 
 [OpenLDAP](https://ns8.nethserver.org/en/latest/user_domains.html#ldap-server-rfc2307) module can be installed **multiple time** per node.
-Account provider OpenLDAP
+
+Install it from `Domain and users` page, then provision it:
+![image](https://github.com/NethServer/ns8-docs/assets/804596/33e8cf82-9b50-4561-a7f4-bda3f6e1980a)
+
 
 - `ldapsearch`
 - Policy Password
@@ -124,14 +129,17 @@ Access it with the `Administrator` user and try it:
 
 ![image](https://github.com/NethServer/ns8-docs/assets/804596/1be6facc-1e39-4ba9-880d-b34fdd490c79)
 
+# External user domains
+
+See 
 
 # Quiz
 
-- How many Active Directory can you install on a cluster? Why?
-Interrogazione
+- How many Active Directory instances can ne installed on a cluster? Why?
+- How OpenLDAP instances can be be installed on a cluster?
+- On which IPs is reachable the Active Directory instance?
+- On which IPs is reachable the OpenLDAP instance?
 
-- quanti Samba per nodo?
-- quanti OpenLDAP per nodo?
-- quali IP avranno i provider? Caso Samba, caso OpenLDAP
+# Q&A
 
-Q&A
+:question: :question: :question: Questions? :question: :question: :question: 
