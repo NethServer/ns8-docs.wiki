@@ -155,7 +155,7 @@ Source: https://community.nethserver.org/t/ns8-change-node-ssh-port-22-permanent
 
 # Quiz
 
-- How can i prepare a USB disk for the backup?
+- Can I execute a backup to a machine in a LAN? What protocols are supported in this scenarios?
 
 # Q&A
 
