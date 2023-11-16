@@ -93,10 +93,22 @@ All web applications can be access from the [Traefik HTTP proxy](https://ns8.net
 Traefik is the TLS terminator for all web applications, it can request Let's Encrypt [TLS certificates](https://ns8.nethserver.org/en/main/certificates.html) usable also inside other applications like the mail server.
 
 There is a one HTTP proxy per node.
+You can see current configuration by accessing the `Settings` page and clicking the `HTTP routes` card.
+![image](https://github.com/NethServer/ns8-docs/assets/804596/bebbf744-a05c-429f-8e9e-4d357790bdb4)
+
+Rules created by modules can't be modified, but it's possible to create custom rules. 
+
+Create a custom rule for the the user portal:
+
+1. Access the "Domains and Users" section.
+2. Click on the label "N provider" for the domain you are interested in.
+3. Remember the name of the provider under the `Providers` section.
+4. Go to `Settings` -> `Routes`.
+5. Select the route with the provider's name you identified earlier, suffixed with `-amld`.
+6. Click on it and copy the URL field that appears in the modal.
+7. Use this URL to create the custom route.
 
 :warning: When configuring an application with Let's Encrypt certificate, such certificate can't be removed!
-
-- UI e rotta custom per portale utente
 
 # Firewall
 Firewall
