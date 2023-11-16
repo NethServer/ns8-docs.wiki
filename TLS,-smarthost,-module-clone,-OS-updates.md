@@ -16,8 +16,9 @@ The [SMTP smarthost](https://ns8.nethserver.org/en/main/modules.html#smtp-smarth
 
 Configuration:
 
-https://github.com/NethServer/ns8-docs/assets/804596/c7501d26-bc89-4890-bf82-ded6026de3cb
  
+![Screenshot from 2023-11-16 16-55-41](https://github.com/NethServer/ns8-docs/assets/804596/e0bc398f-135a-42f3-8e6f-f744b2a2e38e)
+
 
 :warning: It's not still integrated with the mail server module.
 
