@@ -1,3 +1,18 @@
+## Node DNS
+
+FQDN
+
+    rlNN.dp.nethserver.net
+
+Additional CNAMEs
+
+    collaboraNN.dp.nethserver.net
+    dokuwikiNN.dp.nethserver.net
+    nextcloudNN.dp.nethserver.net
+    passwordNN.dp.nethserver.net
+    roundcubeNN.dp.nethserver.net
+    webtopNN.dp.nethserver.net
+
 ## SSH key pair :key: 
 
 Generate a new SSH key `labkey` (and `labkey.pub`)
