@@ -47,6 +47,14 @@ Select `Internal` and click `Next`
 Next select `Samba`:
 ![image](https://github.com/NethServer/ns8-docs/assets/804596/135d19d6-0021-464f-ba37-35f07d627359)
 
+You can now provision the domain:
+![image](https://github.com/NethServer/ns8-docs/assets/804596/20bcdadf-ca58-4a86-9cf5-2c5e4f55ff0a)
+
+
+Enable the file server:
+![image](https://github.com/NethServer/ns8-docs/assets/804596/2ab65d8b-2517-4b76-a12b-042813131e9e)
+
+
 
 
 Account provider Samba e File Server
