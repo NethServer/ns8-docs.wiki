@@ -8,7 +8,7 @@ Point your Browser to
 
     https://<server_ip_or_fqdn>/cluster-admin/
 
-## Multinode training
+## Cluster administration
 
 Reference https://ns8.nethserver.org/en/main/cluster.html
 
@@ -42,7 +42,7 @@ Change the leader node
 - reachable leader (Nodes page)
 - unreachable leader https://ns8.nethserver.org/en/main/cluster.html#unreachable-leader-node
     
-## Audit trail
+## Audit trail page
 
 Select action `create-task` :information_source: 
 
