@@ -24,21 +24,20 @@ Configuration:
 
 # Clone and move
 
-Clonare/Traslocare un'applicazione
+You can [clone and move applications](https://ns8.nethserver.org/en/main/modules.html#clone-and-move-applications).
 
-- Test moduli con il clone
+The clone feature can be used to test changes on the application configuration.
+After cloning an application, if the application is reachable using a domain, make sure to change the HTTP route and/or create a new DNS record.
 
 # OS updates
 
-Aggiornamento OS (Rocky Linux)
+[Operating system updates](https://ns8.nethserver.org/en/main/os_updates.html) are not currently managed by NS8.
 
-- Al momento manuale, policy da decidere per la stable
+On Rocky Linux, `baseos` and `appstream` DNF repositories are redirect to `mirrorlist.nethserver.org`: see `/etc/yum.repos.d/nethserver.repo` file. In the future we will provide stable mirrors.
 
 # NethServer 7 migration
 
-Scenari d'uso e differenze con NS7 - Migrazione
-
-- Stato del tool di migrazione
+[Migration](https://ns8.nethserver.org/en/main/migration.html) is in beta phase. Currently only NethVoice module is not supported.
 
 # Quiz
 
