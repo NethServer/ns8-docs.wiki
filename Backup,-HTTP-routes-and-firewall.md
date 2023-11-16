@@ -2,7 +2,7 @@
 
 ## Cluster backup
 
-First things first: setup a passphrase to encrypt the cluster backup.
+First things first: setup a passphrase to encrypt the [cluster backup](https://ns8.nethserver.org/en/main/backup.html).
 ![image](https://github.com/NethServer/ns8-docs/assets/804596/9922e4b9-808d-43c3-9683-5e5479ff9ef0)
 
 The cluster configuration backup is used to restore the system in case of a disaster.
@@ -72,24 +72,31 @@ systemctl --user status backup1.timer
 
 Access again the wiki and delete the page. 
 
-It's now time to restore the lost page from backup!
+It's now time to [restore](https://ns8.nethserver.org/en/main/backup.html#application-restore) the lost page from backup!
 Access the `Backup` page, on the bottom click on `Restore an app`:
 ![image](https://github.com/NethServer/ns8-docs/assets/804596/cd7867a8-f49d-4c06-b2a0-95ef951b305a)
 
 Select the app instance to restore and tick the `Replace existing <xxx> instance`:
 ![image](https://github.com/NethServer/ns8-docs/assets/804596/83bb09cb-ffe2-4806-905d-9edcd0c952a9)
 
+Select the destination and run restore.
+At the end, the `dokuwiki1` instance should be replaced with the restored one.
 
-
-Restore e Disaster Recovery
-\- restore di nextcloud (con replace)
+:warning: if you are still logged into the system as `dokuwiki1`, the restore will fail with the following error:
+```
+userdel: user dokuwiki1 is currently used by process 19853
+```
 
 # HTTP routes
-Traefik e Rotte HTTP
 
-- TLS terminator, uno per nodo
+All web applications can be access from the [Traefik HTTP proxy](https://ns8.nethserver.org/en/main/proxy.html).
+Traefik is the TLS terminator for all web applications, it can request Let's Encrypt [TLS certificates](https://ns8.nethserver.org/en/main/certificates.html) usable also inside other applications like the mail server.
+
+There is a one HTTP proxy per node.
+
+:warning: When configuring an application with Let's Encrypt certificate, such certificate can't be removed!
+
 - UI e rotta custom per portale utente
-- (!) non si può rimuovere il certificato LE
 
 # Firewall
 Firewall
