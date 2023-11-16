@@ -1,33 +1,36 @@
 # Uninstall and reinstall
 
-Access the leader:
-```
+Access the leader node:
+```bash
 ssh root@dn1.leader.cluster0.gs.nethserver.net
 ```
 
 Uninstall the current NS8 version (all data will be lost):
-```
-XXX
+```bash
+bash /var/lib/nethserver/node/uninstall.sh
 ```
 
-Now [install a custom image](https://nethserver.github.io/ns8-core/quickstart/#core-install-custom-images) (RC2):
-```
+Now [install a testing release](https://nethserver.github.io/ns8-core/quickstart/#core-install-custom-images) (RC2):
+```bash
 curl https://raw.githubusercontent.com/NethServer/ns8-core/main/core/install.sh > install.sh
 TESTING=1 bash install.sh ghcr.io/nethserver/core:2.2.0-rc.1
 ```
 
-[Uninstall & Reinstall RC]
+Then, initialize the leader node (quick and dirty from command line):
+```
+create-cluster dn1.leader.cluster0.gs.nethserver.net:55820 10.5.4.0/24 Nethesis,1234
+```
 
-Installazione RC con Repo testing
+TODO: enable testing repository
 
-- comando speciale di installazione
-
+## Samba AD
 Account provider Samba e File Server
 
 - Creare share, permessi
 - Ispezionare una share con smbclient
 - Lista utenti con smbtool
 
+## OpenLDAP
 Account provider OpenLDAP
 
 - `ldapsearch`
