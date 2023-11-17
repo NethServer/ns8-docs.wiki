@@ -18,6 +18,8 @@ Run the Nextcloud CLI tool
 
 Ref https://nethserver.github.io/ns8-core/modules/rootless_rootfull/#rootless-vs-rootfull
 
+![image](https://github.com/NethServer/ns8-docs/assets/2920838/9065ea1b-b535-4f19-971a-5de437f61fd1)
+
 List module instances in local node :cowboy_hat_face:
 
     ls /home
