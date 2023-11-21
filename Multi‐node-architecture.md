@@ -1,8 +1,8 @@
 ## Installation
 
 Admin's manual:
-- prerequisites -- https://ns8.nethserver.org/en/main/system_requirements.html
-- install procedure -- https://ns8.nethserver.org/en/main/install.html
+- prerequisites -- https://docs.nethserver.org/projects/ns8/en/latest/system_requirements.html
+- install procedure -- https://docs.nethserver.org/projects/ns8/en/latest/install.html
 
 Point your Browser to
 
@@ -10,7 +10,7 @@ Point your Browser to
 
 ## Cluster administration
 
-Reference https://ns8.nethserver.org/en/main/cluster.html
+Reference https://docs.nethserver.org/projects/ns8/en/latest/cluster.html
 
 By pairs, :two_men_holding_hands:/:two_men_holding_hands: leader/worker
 
@@ -40,7 +40,7 @@ Core updates
 
 Change the leader node
 - reachable leader (Nodes page)
-- unreachable leader https://ns8.nethserver.org/en/main/cluster.html#unreachable-leader-node
+- unreachable leader https://docs.nethserver.org/projects/ns8/en/latest/cluster.html#unreachable-leader-node
     
 ## Audit trail page
 

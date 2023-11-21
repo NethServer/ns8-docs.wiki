@@ -1,6 +1,6 @@
 # TLS certificates
 
-You can [upload custom TLS certificates or request Let's Encrypt ones](https://ns8.nethserver.org/en/main/certificates.html).
+You can [upload custom TLS certificates or request Let's Encrypt ones](https://docs.nethserver.org/projects/ns8/en/latest/certificates.html).
 
 Certificates are available from `Settings` page, click on `TLS certificates` card.
 
@@ -12,7 +12,7 @@ After a while, the certificate is created: just reload (CTRL+R) the cluster-admi
 
 # Smarthost
 
-The [SMTP smarthost](https://ns8.nethserver.org/en/main/modules.html#smtp-smarthost) can be used by modules to send mail.
+The [SMTP smarthost](https://docs.nethserver.org/projects/ns8/en/latest/modules.html#smtp-smarthost) can be used by modules to send mail.
 
 Configuration:
 
@@ -24,20 +24,20 @@ Configuration:
 
 # Clone and move
 
-You can [clone and move applications](https://ns8.nethserver.org/en/main/modules.html#clone-and-move-applications).
+You can [clone and move applications](https://docs.nethserver.org/projects/ns8/en/latest/modules.html#clone-and-move-applications).
 
 The clone feature can be used to test changes on the application configuration.
 After cloning an application, if the application is reachable using a domain, make sure to change the HTTP route and/or create a new DNS record.
 
 # OS updates
 
-[Operating system updates](https://ns8.nethserver.org/en/main/os_updates.html) are not currently managed by NS8.
+[Operating system updates](https://docs.nethserver.org/projects/ns8/en/latest/os_updates.html) are not currently managed by NS8.
 
 On Rocky Linux, `baseos` and `appstream` DNF repositories are redirect to `mirrorlist.nethserver.org`: see `/etc/yum.repos.d/nethserver.repo` file. In the future we will provide stable mirrors.
 
 # NethServer 7 migration
 
-[Migration](https://ns8.nethserver.org/en/main/migration.html) is in beta phase. Currently only NethVoice module is not supported.
+[Migration](https://docs.nethserver.org/projects/ns8/en/latest/migration.html) is in beta phase. Currently only NethVoice module is not supported.
 
 # Quiz
 

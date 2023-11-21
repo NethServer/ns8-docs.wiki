@@ -135,12 +135,12 @@ All OpenLDAP instance for the same domain are configured as replica in master-ma
 
 # Password policies
 
-You can change password strength and expiration [policies](https://ns8.nethserver.org/en/main/user_domains.html#password-policy) from the provider page:
+You can change password strength and expiration [policies](https://docs.nethserver.org/projects/ns8/en/latest/user_domains.html#password-policy) from the provider page:
 ![image](https://github.com/NethServer/ns8-docs/assets/804596/071ab804-e85d-44b7-9acf-5bd1c2626df6)
 
 # User portal
 
-The [user portal](https://ns8.nethserver.org/en/main/user_domains.html#user-management-portal) can be used by users to change their own password.
+The [user portal](https://docs.nethserver.org/projects/ns8/en/latest/user_domains.html#user-management-portal) can be used by users to change their own password.
 It's available at `https://<fqdn>/users-admin/<domain>
 Example: `https://dn1.leader.cluster0.gs.nethserver.net/users-admin/ad.leader.cluster0.gs.nethserver.net/#/login`
 

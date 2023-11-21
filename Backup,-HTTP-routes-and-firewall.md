@@ -2,7 +2,7 @@
 
 ## Cluster backup
 
-First things first: setup a passphrase to encrypt the [cluster backup](https://ns8.nethserver.org/en/main/backup.html).
+First things first: setup a passphrase to encrypt the [cluster backup](https://docs.nethserver.org/projects/ns8/en/latest/backup.html).
 ![image](https://github.com/NethServer/ns8-docs/assets/804596/9922e4b9-808d-43c3-9683-5e5479ff9ef0)
 
 The cluster configuration backup is used to restore the system in case of a disaster.
@@ -16,7 +16,7 @@ Data backup are executed with `restic`: a new restic encryption key is randomly 
 Create a new backup repository for local storage:
 ![image](https://github.com/NethServer/ns8-docs/assets/804596/0533cd23-1201-4ff9-b273-02797a68d1fd)
 
-You can [attach the local storage to a custom disk](https://ns8.nethserver.org/en/main/backup.html#local-storage).
+You can [attach the local storage to a custom disk](https://docs.nethserver.org/projects/ns8/en/latest/backup.html#local-storage).
 
 :hammer_and_wrench: Prepare a fake disk to be attached to local backup repository:
 ```
@@ -72,7 +72,7 @@ systemctl --user status backup1.timer
 
 Access again the wiki and delete the page. 
 
-It's now time to [restore](https://ns8.nethserver.org/en/main/backup.html#application-restore) the lost page from backup!
+It's now time to [restore](https://docs.nethserver.org/projects/ns8/en/latest/backup.html#application-restore) the lost page from backup!
 Access the `Backup` page, on the bottom click on `Restore an app`:
 ![image](https://github.com/NethServer/ns8-docs/assets/804596/cd7867a8-f49d-4c06-b2a0-95ef951b305a)
 
@@ -89,8 +89,8 @@ userdel: user dokuwiki1 is currently used by process 19853
 
 # HTTP routes
 
-All web applications can be access from the [Traefik HTTP proxy](https://ns8.nethserver.org/en/main/proxy.html).
-Traefik is the TLS terminator for all web applications, it can request Let's Encrypt [TLS certificates](https://ns8.nethserver.org/en/main/certificates.html) usable also inside other applications like the mail server.
+All web applications can be access from the [Traefik HTTP proxy](https://docs.nethserver.org/projects/ns8/en/latest/proxy.html).
+Traefik is the TLS terminator for all web applications, it can request Let's Encrypt [TLS certificates](https://docs.nethserver.org/projects/ns8/en/latest/certificates.html) usable also inside other applications like the mail server.
 
 There is a one HTTP proxy per node.
 You can see current configuration by accessing the `Settings` page and clicking the `HTTP routes` card.
@@ -112,7 +112,7 @@ Create a custom rule for the the user portal:
 
 # Firewall
 
-NS8 comes with a [built-in firewall](https://ns8.nethserver.org/en/main/firewall.html) to protect local running applications.
+NS8 comes with a [built-in firewall](https://docs.nethserver.org/projects/ns8/en/latest/firewall.html) to protect local running applications.
 
 You can see the firewall rules from the nodes page:
 ![image](https://github.com/NethServer/ns8-docs/assets/804596/d572ae92-20af-463c-be22-b912079d2d3c)
@@ -150,7 +150,7 @@ Source: https://community.nethserver.org/t/ns8-change-node-ssh-port-22-permanent
 
 # Cockpit
 
-[Can I use Cockpit on NS8?](https://ns8.nethserver.org/en/main/faq.html#does-nethserver-8-have-cockpit) Maybe.
+[Can I use Cockpit on NS8?](https://docs.nethserver.org/projects/ns8/en/latest/faq.html#does-nethserver-8-have-cockpit) Maybe.
 
 
 # Quiz
